@@ -27,7 +27,7 @@ public class AStarPlanner extends AbstractPlanner {
         Map<Map<Variable, Object>, Double> value = new HashMap<>(); //Ce dictionnaire permet d'associer à chaque noeud son heurisrique
 
         
-        Queue<Map<Variable, Object>> open = new PriorityQueue<>(new StateComparator(distance)); //Ensemble des noeuds à explorer triés selon les distances
+        Queue<Map<Variable, Object>> open = new PriorityQueue<>(new StateComparator(value)); //Ensemble des noeuds à explorer triés selon les distances
         open.offer(this.initialState); //On y met d'abord notre état initial
         father.put(this.initialState, null);
         distance.put(this.initialState,0.0); //La distance du noeud de départ par rapport à lui-même est évidemment 0
