@@ -136,7 +136,7 @@ public class BlocksWorldUtil {
         WorldVariables variableBuilder = new WorldVariables(blocksCount, stacksCount);
         List<Integer> bases = new ArrayList<>();
         // Préparer toutes les bases possibles (-piles pour piles et blocs)
-        for (int base = -stacksCount; base < blocksCount; base += 1) {
+        for (int base = -stacksCount; base < 0; base += 1) {
             bases.add(base);
         }
         Set<Integer> setBases = new HashSet<>();
