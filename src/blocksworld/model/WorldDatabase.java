@@ -48,7 +48,7 @@ public class WorldDatabase extends BlocksWorldStructure{
                 for(int j=0; j<size; j++){
 
                     if(j==0){
-                        int position = i+1;
+                        int position = -(i+1);
                         res.add(new BooleanVariable("on-table"+transactions.get(i).get(j)+","+ position)); //On place le premier élément de la sous-liste sur la table
                     }
                     if(j > 0){
