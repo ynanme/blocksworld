@@ -1,0 +1,10 @@
+# Compilation outputs
+/build/
+*.class
+
+# External libraries
+/lib/
+*.jar
+
+# Local material
+/context/
