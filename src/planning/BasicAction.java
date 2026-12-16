@@ -22,7 +22,7 @@ public class BasicAction implements Action{
 
     @Override
     public Map<Variable,Object> getPrecondition () {
-        return this.effect;
+        return this.precondition;
     }
 
     @Override
