@@ -177,8 +177,14 @@ Display a randomly generated Blocks World configuration.
 
 ```bash
 make representation
-make representation REPRESENTATION_ARGS="10 5"
+make representation REPRESENTATION_ARGS="7 4"
 ```
+
+Parameters: number of blocks, number of stacks.
+
+<p align="center">
+  <img src="assets/representation.png" alt="Blocks World configuration" width="500">
+</p>
 
 ### Graphical simulation
 
@@ -186,10 +192,14 @@ Visualize the execution of a plan step by step.
 
 ```bash
 make simulation
-make simulation SIMULATION_ARGS="5 3 6 4 1"
+make simulation SIMULATION_ARGS="3 3 2 4 1"
 ```
 
 Parameters: number of blocks, number of stacks, planner, constraint set and delay between steps in seconds.
+
+<p align="center">
+  <img src="assets/hanoi.gif" alt="Towers of Hanoi planning simulation" width="500">
+</p>
 
 ### Blocks World data mining
 
